@@ -1,0 +1,180 @@
+/* hallmark:v2.0.0 | theme:porcelain-liquid-glass | genre:editorial-fintech | signature:olive-grain-case-pass */
+/* critique:warm-porcelain-tactile-glass-with-obsidian-vault-mode | waive:none */
+@import "tailwindcss";
+
+:root {
+  --font-serif: "Instrument Serif", "Playfair Display", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-bengali: "Noto Sans Bengali", "Plus Jakarta Sans", sans-serif;
+  --bg-canvas: #F5F4F0;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #ECEAE3;
+  --bg-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.84), rgba(240, 238, 232, 0.62), rgba(215, 222, 232, 0.48));
+  --border-hairline: rgba(17, 17, 17, 0.08);
+  --border-strong: rgba(17, 17, 17, 0.16);
+  --text-primary: #111111;
+  --text-secondary: rgba(17, 17, 17, 0.64);
+  --text-muted: rgba(17, 17, 17, 0.44);
+  --accent-obsidian: #111111;
+  --accent-obsidian-fg: #FFFFFF;
+  --accent-lime: #D9F93D;
+  --accent-lime-fg: #111111;
+  --status-emerald: #1F9D6B;
+  --status-amber: #F59E0B;
+  --status-coral: #EF4444;
+  --status-slate: #5B7C99;
+  --shadow-card: 0 12px 40px rgba(17, 17, 17, 0.06);
+  --radius-card: 28px;
+  --radius-inner: 20px;
+  --radius-pill: 9999px;
+}
+
+[data-theme="olive"] {
+  --bg-canvas: #3D471F;
+  --bg-surface: rgba(255, 255, 255, 0.12);
+  --bg-surface-muted: rgba(255, 255, 255, 0.08);
+  --bg-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.08));
+  --border-hairline: rgba(255, 255, 255, 0.18);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --text-primary: #F8F8F5;
+  --text-secondary: rgba(248, 248, 245, 0.76);
+  --text-muted: rgba(248, 248, 245, 0.56);
+  --accent-obsidian: #FFFFFF;
+  --accent-obsidian-fg: #111111;
+  --shadow-card: 0 16px 44px rgba(17, 17, 17, 0.22);
+}
+
+[data-theme="obsidian"] {
+  --bg-canvas: #0A0A0B;
+  --bg-surface: #141416;
+  --bg-surface-muted: #1B1B1F;
+  --bg-glass: linear-gradient(135deg, rgba(28, 28, 32, 0.88), rgba(16, 16, 19, 0.76));
+  --border-hairline: rgba(245, 244, 240, 0.09);
+  --border-strong: rgba(245, 244, 240, 0.18);
+  --text-primary: #F5F4F0;
+  --text-secondary: rgba(245, 244, 240, 0.66);
+  --text-muted: rgba(245, 244, 240, 0.45);
+  --accent-obsidian: #F5F4F0;
+  --accent-obsidian-fg: #0A0A0B;
+  --shadow-card: 0 16px 48px rgba(0, 0, 0, 0.45);
+}
+
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.font-bengali {
+  font-family: var(--font-bengali), var(--font-jakarta), sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-porcelain {
+  background-color: #F5F4F0;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(232, 214, 195, 0.42), transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(204, 224, 200, 0.34), transparent 40%);
+}
+
+.canvas-olive {
+  background-color: #4F5829;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(183, 213, 78, 0.25), transparent 45%),
+    linear-gradient(145deg, #3D4F1B 0%, #6C842D 42%, #A87562 100%);
+}
+
+.canvas-obsidian {
+  background-color: #0A0A0B;
+  background-image:
+    radial-gradient(circle at 80% 14%, rgba(155, 42, 54, 0.22), transparent 44%),
+    radial-gradient(rgba(245, 244, 240, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 20px 20px;
+}
+
+.card-surface {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.card-liquid-glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+}
+
+.card-olive-signature {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 18% 20%, #B7D54E 0%, #6C842D 48%, #3D4F1B 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-card);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-terracotta-signature {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #8C6849 0%, #B8867D 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-card);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.grain-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.09;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-lime);
+  outline-offset: 2px;
+}
+
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fadeRise 220ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-rise,
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
